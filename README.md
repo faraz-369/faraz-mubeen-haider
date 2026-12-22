@@ -1,5 +1,9 @@
 # Faraz Mubeen Haider: portfolio
 
+**Live site:** https://faraz-mubeen-haider.vercel.app
+
+Pushing to `main` publishes the site automatically through Vercel.
+
 A Next.js site for Faraz Mubeen Haider, Backend & AI Systems Engineer. Every project, role and achievement links to evidence and carries a label showing how far it can be checked.
 
 ## Run it
