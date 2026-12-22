@@ -1,0 +1,11 @@
+node_modules
+.venv
+.next
+out
+.env
+.env.local
+.DS_Store
+*.log
+*.tsbuildinfo
+.vercel
+.env*
