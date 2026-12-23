@@ -43,14 +43,14 @@ const projects = [
     number: "03",
     type: "Multi-tenant backend",
     name: "PortfolioPulse",
-    description: "A multi-tenant reporting backend where database constraints back up the tenant checks in application code.",
+    description: "A full-stack, multi-tenant reporting app where database constraints back up the tenant checks in application code.",
     details: [
       "Problem: A single missed filter in application code is a cross-tenant data leak.",
       "Decision: Constraints reject records that mix two organisations, on top of organisation-scoped queries, with RBAC, approval-gated analytics, and SHA-256 idempotency keys for retried writes.",
       "Measure: Six versioned Alembic migrations, JWT and Argon2 auth, an audit record per state change.",
       "Cost: More schema complexity than an application-level filter."
     ],
-    stack: ["FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic"],
+    stack: ["FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "Next.js"],
     href: "https://github.com/faraz-369/portfolio-pulse"
   }
 ];

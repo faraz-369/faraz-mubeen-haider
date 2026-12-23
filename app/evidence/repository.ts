@@ -69,9 +69,9 @@ export const evidenceItems: EvidenceItem[] = [
   },
   {
     id: "portfoliopulse", title: "PortfolioPulse", organisation: "Personal project", date: "2026", category: "Projects", status: "verifiable",
-    summary: "A multi-organisation reporting backend with access control, reviewed submissions and an audit trail.",
+    summary: "A full-stack reporting app for several organisations, with access control, reviewed submissions and an audit trail.",
     contribution: "Sole author. Independent demonstration using synthetic data.", basis: "Public code, migrations and tests, and a view-only live demo.",
-    capability: "FastAPI, PostgreSQL, access control",
+    capability: "FastAPI, PostgreSQL, Next.js, access control",
     image: { src: "/proof/portfolio-pulse-live.webp", alt: "Live PortfolioPulse dashboard: revenue, expenses and profit from approved reports, with recent submissions marked pending review, validation failed or approved. Synthetic data.", width: 1920, height: 1200 },
     story: "/projects/portfoliopulse",
     links: [{ label: "Live demo", href: "https://portfolio-pulse-sand.vercel.app" }, { label: "Code", href: "https://github.com/faraz-369/portfolio-pulse" }]
