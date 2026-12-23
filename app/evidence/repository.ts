@@ -154,7 +154,7 @@ export const evidenceItems: EvidenceItem[] = [
   {
     id: "techloset", title: "Agentic AI Developer", organisation: "Techloset", date: "Nov 2026 to present", category: "Experience", status: "documented",
     summary: "Turning client needs into LLM-integrated software with an engineering team.",
-    contribution: "Current role.", basis: "Redacted offer letter.", capability: "Requirements, LLM integration",
+    contribution: "Current role.", basis: "Redacted offer letter and November 2026 payslip.", capability: "Requirements, LLM integration",
     story: "/experience/techloset", links: []
   },
   {

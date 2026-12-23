@@ -42,6 +42,12 @@ export const stories: Story[] = [
         description: "The offer letter confirms a full-time Agentic AI Developer offer at TechloSet Solutions, effective 13 November 2026. Salary, office address, and signatures are redacted. This is evidence of the offer and stated role, not an employment contract or independent proof of ongoing work.",
         image: "/evidence/techloset-offer-letter-redacted.png",
         label: "Offer letter"
+      },
+      {
+        title: "Redacted payslip, November 2026",
+        description: "My November 2026 payslip from Techloset. It shows my name, department and the pay period, which supports that I started work after the offer. Payroll lists my designation as Associate Software Engineer; the offer letter names the role Agentic AI Developer. Pay, attendance, bank details, employee ID and the signature are hidden.",
+        image: "/evidence/techloset-payslip-redacted.png",
+        label: "Payslip"
       }
     ],
     story: "I joined Techloset, a software development company in Faisalabad, as an Agentic AI Developer. I work from the client's business problem first, then translate it into technical requirements and solutions. Alongside the engineering team, I work on LLM-integrated workflows from solution development through delivery.",
