@@ -70,11 +70,11 @@ export const evidenceItems: EvidenceItem[] = [
   {
     id: "portfoliopulse", title: "PortfolioPulse", organisation: "Personal project", date: "2026", category: "Projects", status: "verifiable",
     summary: "A multi-organisation reporting backend with access control, reviewed submissions and an audit trail.",
-    contribution: "Sole author. Independent demonstration using synthetic data.", basis: "Public code, migrations and tests.",
+    contribution: "Sole author. Independent demonstration using synthetic data.", basis: "Public code, migrations and tests, and a view-only live demo.",
     capability: "FastAPI, PostgreSQL, access control",
     image: { src: "/proof/portfoliopulse.webp", alt: "PortfolioPulse workflow: a report fails two validation rules, is corrected, reviewed and approved before it counts", width: 1400, height: 875 },
     story: "/projects/portfoliopulse",
-    links: [{ label: "Code", href: "https://github.com/faraz-369/portfoliopulse" }]
+    links: [{ label: "Live demo", href: "https://portfolio-pulse-sand.vercel.app" }, { label: "Code", href: "https://github.com/faraz-369/portfolio-pulse" }]
   },
   {
     id: "github", title: "15th in Pakistan by public GitHub commits", organisation: "committers.top", date: "22 Dec 2026", category: "Projects", status: "verifiable",

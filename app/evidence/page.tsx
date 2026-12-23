@@ -43,15 +43,15 @@ const projects = [
     number: "03",
     type: "Multi-tenant backend",
     name: "PortfolioPulse",
-    description: "A multi-tenant reporting backend where tenant isolation is enforced in the database, not in application code.",
+    description: "A multi-tenant reporting backend where database constraints back up the tenant checks in application code.",
     details: [
       "Problem: A single missed filter in application code is a cross-tenant data leak.",
-      "Decision: Tenant consistency enforced at the schema and constraint layer, with RBAC, approval-gated analytics, and SHA-256 idempotency keys for retried writes.",
-      "Measure: Five versioned Alembic migrations, JWT and Argon2 auth, an audit record per state change.",
+      "Decision: Constraints reject records that mix two organisations, on top of organisation-scoped queries, with RBAC, approval-gated analytics, and SHA-256 idempotency keys for retried writes.",
+      "Measure: Six versioned Alembic migrations, JWT and Argon2 auth, an audit record per state change.",
       "Cost: More schema complexity than an application-level filter."
     ],
     stack: ["FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic"],
-    href: "https://github.com/faraz-369/portfoliopulse"
+    href: "https://github.com/faraz-369/portfolio-pulse"
   }
 ];
 
@@ -92,10 +92,10 @@ const decisions = [
     cost: "Results do not generalise to real model behaviour."
   },
   {
-    title: "Tenant isolation enforced in the database",
-    decision: "Enforce tenant consistency at the schema and constraint layer.",
-    rejected: "Filtering by tenant_id in every application query.",
-    why: "One missed filter is a data breach, and the failure is silent.",
+    title: "Tenant consistency backed by database constraints",
+    decision: "Scope queries by organisation, and add constraints that reject records mixing two organisations.",
+    rejected: "Relying on application filters alone.",
+    why: "A mistake in the code could otherwise save a record against the wrong organisation. Constraints protect writes; reads still depend on scoped queries.",
     cost: "More schema complexity and more migrations."
   }
 ];

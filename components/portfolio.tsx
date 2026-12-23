@@ -12,7 +12,7 @@ const selectedWork: { slug: string; evidenceId?: string; result: string }[] = [
   { slug: "querylens", result: "53 of 60 test questions answered correctly, including 27 of 30 it was never tuned on. My own measurement, on one database." },
   { slug: "retryguard", result: "Where a payment had already gone through, blind retry charged twice in 10 of 10 simulated runs. State-aware recovery never did." },
   { slug: "rag-agent-failure-catalog", evidenceId: "rag-catalog", result: "52 automated tests across ten failure modes. They run offline, so anyone can repeat them." },
-  { slug: "portfoliopulse", result: "Tenant rules enforced by the database, five versioned migrations and an audit record for each state change. Synthetic data." }
+  { slug: "portfoliopulse", result: "Tenant rules backed by database constraints, six versioned migrations and an audit record for each state change. Synthetic data." }
 ];
 
 const alsoBuilt = [
@@ -25,7 +25,7 @@ const alsoBuilt = [
 const principles = [
   { title: "Treat model output as untrusted", text: "QueryLens rebuilds every query from a checked syntax tree. The model's own text is never executed.", href: "/projects/querylens" },
   { title: "Test the recovery, not only the success", text: "RetryGuard judges a run by the rules it broke, because a finished task can still have charged someone twice.", href: "/projects/retryguard" },
-  { title: "Put the controls in the data layer", text: "PortfolioPulse uses database constraints to keep organisations apart, so isolation does not depend on every query being right.", href: "/projects/portfoliopulse" },
+  { title: "Put the controls in the data layer", text: "PortfolioPulse uses database constraints to reject records that mix two organisations, on top of the access checks in the code.", href: "/projects/portfoliopulse" },
   { title: "Publish the limits with the number", text: "Each project page says what its results do not show. I use AI coding tools, and I own the design, review and testing.", href: "/evidence#limits" }
 ];
 

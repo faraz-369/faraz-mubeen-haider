@@ -104,7 +104,8 @@ export const projects: Project[] = [
     testing: ["Pytest application coverage", "Database constraint verification", "Role and organization access test cases"],
     limitations: ["Personal prototype, not presented as a commercial production deployment", "No verified customer or usage metrics", "Operational infrastructure may require environment-specific configuration"],
     stack: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "Pytest"],
-    github: "https://github.com/faraz-369/portfoliopulse",
+    github: "https://github.com/faraz-369/portfolio-pulse",
+    demo: "https://portfolio-pulse-sand.vercel.app",
     images: [
       { src: "/proof/portfoliopulse.webp", alt: "A report fails two validation rules, then a corrected file is reviewed and approved", width: 1400, height: 875, caption: "Illustration, not a screenshot. It uses the project's own sample file, validation rules and submission states." },
       { src: "/evidence/portfoliopulse-workflow.svg", alt: "Diagram of the workflow: input, validate, persist, then review and report", width: 1440, height: 760, caption: "How a report moves through the system." }
