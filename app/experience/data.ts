@@ -1,4 +1,4 @@
-import { BICON_POST, hackathonSubmissions, LABLAB_PROFILE, RECOMMENDATIONS, STANFORD_2025, STANFORD_2026 } from "../evidence/repository";
+import { BICON_ANNOUNCEMENT, BICON_POST, hackathonSubmissions, LABLAB_PROFILE, RECOMMENDATIONS, STANFORD_2025, STANFORD_2026 } from "../evidence/repository";
 
 export type Evidence = { title: string; description: string; href?: string; image?: string; label?: string; linkLabel?: string };
 export type Story = {
@@ -351,9 +351,10 @@ export const recognitions: Story[] = [
     challenge: "The explanation had to be useful to someone who will not install a new app or read a tariff table.",
     contribution: ["One of three authors named on the thesis."],
     approach: ["Use WhatsApp, which people already have.", "Break the bill into individual charges, compare it with earlier months and suggest savings."],
-    outcome: ["Shortlisted to pitch at BICON's Startup Pitching Day.", "Selected for BICON-NUML Cohort 10.", "Thesis submitted in July 2026."],
+    outcome: ["Shortlisted to pitch at BICON's Startup Pitching Day.", "Selected for BICON-NUML Cohort 10, announced by the NUML Computing Society in June 2026.", "Thesis submitted in July 2026."],
     stack: ["Product design", "Applied AI", "Teamwork"],
     evidence: [
+      { title: "University announcement", description: "Published by the NUML Computing Society on 3 June 2026. It names me and BillBachao among the projects selected for BICON-NUML Cohort 10. GreenTrack, also shown, is Shaheer Asim's separate project.", image: "/proof/bicon-numl.jpg", href: BICON_ANNOUNCEMENT, label: "Publicly verifiable", linkLabel: "Open the university's post" },
       { title: "Bound thesis", description: "The cover names the three authors, the supervisor and the university.", image: "/proof/thesis.webp", href: BICON_POST, label: "Supported by document", linkLabel: "Open selection and thesis post" },
       { title: "Product concept", description: "A concept image of the chat and dashboard, not a screenshot of a released product.", image: "/proof/billbachao.webp", label: "Concept" }
     ],

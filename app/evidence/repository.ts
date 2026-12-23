@@ -30,6 +30,7 @@ export type EvidenceItem = {
 const li = (id: string) => `https://www.linkedin.com/feed/update/urn:li:activity:${id}/`;
 export const LEARNER_POST = "https://lnkd.in/p/dr3Ufjfu";
 export const BICON_POST = "https://lnkd.in/p/dHW92p6b";
+export const BICON_ANNOUNCEMENT = "https://lnkd.in/p/dqmus2uK";
 export const RECOMMENDATIONS = "https://www.linkedin.com/in/faraz369/details/recommendations/";
 export const STANFORD_2026 = "https://digitalcredential.stanford.edu/check/E9C53516065E0F9B8E55387991CADE9A067B02CFE3367DF4A852F321F26114B4Z0cvamtYRSsrcFhJWUI4Nk1pSkRpKzU4YjN3ajBDaXAxSHhiM1NsUkVJdlFjUmwz";
 export const STANFORD_2025 = "https://digitalcredential.stanford.edu/check/DD8CB3B2B373B57B64504BE90B726A1947CC4D7948473921819D8A046BA96B48S2tiWkszRjhKSXl1MENFWnQ1ZHRQN25pSFV6ZnZKN3o3MzQyREZaNXl2aUhiZit2";
@@ -91,13 +92,13 @@ export const evidenceItems: EvidenceItem[] = [
     links: [{ label: "Paper", href: "https://drive.google.com/file/d/1-n_fBNx1M050bD0n-33sCauIhsugFoAy/view" }, { label: "Code", href: "https://github.com/faraz-369/SafeLite" }]
   },
   {
-    id: "billbachao", title: "BillBachao, selected for BICON Cohort 10", organisation: "NUML Faisalabad final-year project", date: "2026", category: "Research", status: "documented",
+    id: "billbachao", title: "BillBachao, selected for BICON Cohort 10", organisation: "NUML Faisalabad final-year project", date: "2026", category: "Research", status: "verifiable",
     summary: "A WhatsApp-first assistant that explains Pakistani electricity bills charge by charge.",
-    contribution: "One of three thesis authors.", basis: "My post about the thesis and the selection, and an announcement by the university's computing society. No public BICON listing.",
+    contribution: "One of three thesis authors.", basis: "A public announcement by the NUML Computing Society naming me and BillBachao, plus my own post about the thesis. BICON itself has no public listing that I could find.",
     capability: "Problem framing, product design",
-    image: { src: "/proof/billbachao.webp", alt: "BillBachao product concept: a WhatsApp chat beside a bill analysis dashboard", width: 1080, height: 782 },
+    image: { src: "/proof/bicon-numl.jpg", alt: "NUML Faisalabad announcement congratulating Faraz Mubeen for BillBachao and Shaheer Asim for GreenTrack on selection in BICON-NUML Cohort-10", width: 1122, height: 1402, fit: "contain" },
     story: "/experience/bicon-billbachao",
-    links: [{ label: "Selection and thesis post", href: BICON_POST }]
+    links: [{ label: "University announcement", href: BICON_ANNOUNCEMENT }, { label: "Selection and thesis post", href: BICON_POST }]
   },
   {
     id: "code-in-place", title: "Section Leader, Code in Place", organisation: "Stanford University", date: "2025 and 2026", category: "Teaching", status: "verifiable",
