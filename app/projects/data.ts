@@ -107,6 +107,7 @@ export const projects: Project[] = [
     github: "https://github.com/faraz-369/portfolio-pulse",
     demo: "https://portfolio-pulse-sand.vercel.app",
     images: [
+      { src: "/proof/portfolio-pulse-live.webp", alt: "Live PortfolioPulse dashboard: revenue, expenses and profit from approved reports, with recent submissions marked pending review, validation failed or approved", width: 1920, height: 1200, caption: "Screenshot of the live demo, 24 December 2026. All companies and figures are synthetic." },
       { src: "/proof/portfoliopulse.webp", alt: "A report fails two validation rules, then a corrected file is reviewed and approved", width: 1400, height: 875, caption: "Illustration, not a screenshot. It uses the project's own sample file, validation rules and submission states." },
       { src: "/evidence/portfoliopulse-workflow.svg", alt: "Diagram of the workflow: input, validate, persist, then review and report", width: 1440, height: 760, caption: "How a report moves through the system." }
     ]
