@@ -190,8 +190,8 @@ export default function Portfolio() {
               <p className="research-step">The product</p>
               <StatusBadge status={billbachao.status} />
               <h3>BillBachao: what am I paying for?</h3>
-              <p className="proof-org">Final-year project, one of three authors · {billbachao.date}</p>
-              <p>An electricity bill in Pakistan lists many separate charges, and they are hard to make sense of. My team designed an assistant that explains each one on WhatsApp, an app people already have.</p>
+              <p className="proof-org">Final-year project, three named authors · {billbachao.date}</p>
+              <p>An electricity bill in Pakistan lists many separate charges, and they are hard to make sense of. I designed and built an assistant to explain each one on WhatsApp, an app people already have. Three of us are named on the thesis; the design and build were my work.</p>
               <p>It was selected for BICON-NUML Cohort 10. That is not a launch, and I have no user numbers to report.</p>
               <div className="proof-links">
                 <Link href="/experience/bicon-billbachao">Full story</Link>

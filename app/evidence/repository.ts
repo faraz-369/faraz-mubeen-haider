@@ -94,7 +94,7 @@ export const evidenceItems: EvidenceItem[] = [
   {
     id: "billbachao", title: "BillBachao, selected for BICON Cohort 10", organisation: "NUML Faisalabad final-year project", date: "2026", category: "Research", status: "verifiable",
     summary: "A WhatsApp-first assistant that explains Pakistani electricity bills charge by charge.",
-    contribution: "One of three thesis authors.", basis: "A public announcement by the NUML Computing Society naming me and BillBachao, plus my own post about the thesis. BICON itself has no public listing that I could find.",
+    contribution: "Three of us are named on the thesis. I designed and built BillBachao myself.", basis: "A public announcement by the NUML Computing Society naming me and BillBachao, plus my own post about the thesis. My part in the work is my own account. BICON itself has no public listing that I could find.",
     capability: "Problem framing, product design",
     image: { src: "/proof/bicon-numl.jpg", alt: "NUML Faisalabad announcement congratulating Faraz Mubeen for BillBachao and Shaheer Asim for GreenTrack on selection in BICON-NUML Cohort-10", width: 1122, height: 1402, fit: "contain" },
     story: "/experience/bicon-billbachao",

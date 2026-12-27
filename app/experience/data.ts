@@ -346,13 +346,13 @@ export const recognitions: Story[] = [
   {
     slug: "bicon-billbachao", kind: "Final-year project", title: "BillBachao", organisation: "NUML Faisalabad · BICON Cohort 10", period: "2026",
     headline: "Explaining Pakistani electricity bills over WhatsApp.",
-    summary: "BillBachao is my final-year project, written with two co-authors and supervised by Dr. Naeem Raza. It was selected for BICON-NUML Cohort 10 in 2026.",
+    summary: "BillBachao is my final-year project, supervised by Dr. Naeem Raza. Three of us are named on the thesis. I designed and built the project myself. It was selected for BICON-NUML Cohort 10 in 2026.",
     context: "Electricity bills in Pakistan carry many separate charges that households find hard to interpret.",
     challenge: "The explanation had to be useful to someone who will not install a new app or read a tariff table.",
-    contribution: ["One of three authors named on the thesis."],
+    contribution: ["Designed and built BillBachao myself. This is my own account.", "One of three authors named on the thesis."],
     approach: ["Use WhatsApp, which people already have.", "Break the bill into individual charges, compare it with earlier months and suggest savings."],
     outcome: ["Shortlisted to pitch at BICON's Startup Pitching Day.", "Selected for BICON-NUML Cohort 10, announced by the NUML Computing Society in June 2026.", "Thesis submitted in July 2026."],
-    stack: ["Product design", "Applied AI", "Teamwork"],
+    stack: ["Product design", "Applied AI"],
     evidence: [
       { title: "University announcement", description: "Published by the NUML Computing Society on 3 June 2026. It names me and BillBachao among the projects selected for BICON-NUML Cohort 10. GreenTrack, also shown, is Shaheer Asim's separate project.", image: "/proof/bicon-numl.jpg", href: BICON_ANNOUNCEMENT, label: "Publicly verifiable", linkLabel: "Open the university's post" },
       { title: "Bound thesis", description: "The cover names the three authors, the supervisor and the university.", image: "/proof/thesis.webp", href: BICON_POST, label: "Supported by document", linkLabel: "Open selection and thesis post" },
