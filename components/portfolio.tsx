@@ -90,6 +90,7 @@ function ProjectMedia({ id }: { id: string }) {
 export default function Portfolio() {
   const safelite = evidenceById("safelite");
   const billbachao = evidenceById("billbachao");
+  const samajh = evidenceById("samajh");
 
   return (
     <>
@@ -180,9 +181,40 @@ export default function Portfolio() {
         </section>
 
         <section className="section" id="research">
-          <SectionHeading eyebrow="Research and product" title="A paper and a final-year product." />
+          <SectionHeading eyebrow="Research and product" title="Working toward AI that ordinary Pakistanis can use and trust." text="One product for electricity bills, and two separate projects on what any such product needs: understanding the message, and testing honestly." />
+          <article className="research-lead">
+            <a className="research-lead-media" href="/proof/bicon-numl.jpg" target="_blank" rel="noreferrer" aria-label="Open the university announcement at full size">
+              <Image src="/proof/bicon-numl.jpg" alt={billbachao.image?.alt ?? ""} width={1122} height={1402} sizes="(max-width: 760px) 100vw, 400px" />
+            </a>
+            <div className="research-lead-body">
+              <p className="research-step">The product</p>
+              <StatusBadge status={billbachao.status} />
+              <h3>BillBachao: what am I paying for?</h3>
+              <p className="proof-org">Final-year project, one of three authors · {billbachao.date}</p>
+              <p>An electricity bill in Pakistan lists many separate charges, and they are hard to make sense of. My team designed an assistant that explains each one on WhatsApp, an app people already have.</p>
+              <p>It was selected for BICON-NUML Cohort 10. That is not a launch, and I have no user numbers to report.</p>
+              <div className="proof-links">
+                <Link href="/experience/bicon-billbachao">Full story</Link>
+                {billbachao.links.map((link) => <a key={link.href} href={link.href} target="_blank" rel="noreferrer">{link.label} <ArrowUpRight size={13} /></a>)}
+              </div>
+            </div>
+          </article>
           <div className="research-grid">
             <article className="research-card">
+              <p className="research-step">The research question</p>
+              <StatusBadge status={samajh.status} />
+              <h3>Samajh: does it understand the message?</h3>
+              <p className="proof-org">Sole author, with AI assistance · {samajh.date}</p>
+              <div className="spellings">
+                <p lang="ur-Latn">bijli ka bill ada mat karo, sirf aakhri tareekh bata do</p>
+                <p lang="ur-Latn">bijli kaa bill adaa mat karu, sirf akhri taarikh bata do</p>
+                <span>Same request: “Do not pay the electricity bill, only tell me the due date.”</span>
+              </div>
+              <p>A helper like BillBachao has to read Roman Urdu, which has no fixed spelling. Samajh is a separate project that studies this with 60 requests in 299 spellings. Its rule-based reader got all 149 messages right in a first test on 30 requests set aside for it. That test is small, and no AI model has been tested yet.</p>
+              <div className="proof-links">{samajh.links.map((link) => <a key={link.href} href={link.href} target="_blank" rel="noreferrer" aria-label={`Samajh: ${link.label.toLowerCase()}`}>{link.label} <ArrowUpRight size={13} /></a>)}</div>
+            </article>
+            <article className="research-card">
+              <p className="research-step">The lesson on testing</p>
               <StatusBadge status={safelite.status} />
               <h3>SafeLite: is the plan wrong, or the controller?</h3>
               <p className="proof-org">Self-published paper, sole author, with AI assistance · {safelite.date}</p>
@@ -193,7 +225,6 @@ export default function Portfolio() {
               <p>Four AI models planned three simulated robot tasks. The figures show how many runs each model completed. Version 1 reported 0% without a real test: its program had crashed and saved every run as a failure. This corrected version explains the error and shares all the data. It has not been peer reviewed.</p>
               <div className="proof-links">{safelite.links.map((link) => <a key={link.href} href={link.href} target="_blank" rel="noreferrer" aria-label={`SafeLite ${link.label.toLowerCase()}`}>{link.label} <ArrowUpRight size={13} /></a>)}</div>
             </article>
-            <EvidenceCard item={billbachao} />
           </div>
         </section>
 

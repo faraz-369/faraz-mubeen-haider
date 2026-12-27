@@ -115,6 +115,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 .research-figures{display:flex;gap:52px;margin:18px 0 22px}.research-figures div{display:flex;flex-direction:column-reverse}
 .research-figures dt{color:var(--muted);font-size:15px}.research-figures dd{margin:0;color:var(--ink);font-size:52px;font-weight:700;line-height:1.05;letter-spacing:-.04em;white-space:nowrap}
 @media(max-width:600px){.research-figures{gap:28px}.research-figures dd{font-size:36px}}
+.research-lead{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);margin-bottom:24px;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.research-lead-media{display:flex;align-items:center;justify-content:center;padding:20px;background:#e8ecf3;border-right:1px solid var(--line)}.research-lead-media img{width:100%;height:auto}
+.research-lead-body{display:flex;flex-direction:column;padding:30px 34px 20px}.research-lead-body h3{margin:14px 0 4px;font-size:30px;line-height:1.18;letter-spacing:-.025em}
+.research-lead-body p{margin:0 0 14px}.research-lead-body .proof-org{margin-bottom:16px}.research-lead-body .proof-links{margin-top:auto}
+.research-lead-body .research-step,.research-card .research-step{margin:0 0 12px;color:var(--accent);font-size:16px;font-weight:600}
+.spellings{margin:8px 0 20px;padding:16px 18px;background:var(--tint);border-radius:var(--radius)}.spellings p{margin:0 0 8px;color:var(--ink);font-size:17px;font-weight:600;line-height:1.4}.spellings span{display:block;font-size:15px}
+@media(max-width:760px){.research-lead{grid-template-columns:minmax(0,1fr)}.research-lead-media{border-right:0;border-bottom:1px solid var(--line)}.research-lead-media img{max-width:300px}.research-lead-body{padding:24px 20px 16px}.research-lead-body h3{font-size:26px}}
 .research-card .proof-links{margin-top:auto}.research-card>p:last-of-type{margin-bottom:20px}
 
 /* Hackathons */
@@ -224,3 +231,4 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
   .story-content{grid-template-columns:minmax(0,1fr);padding-top:44px;padding-bottom:60px}.story-aside{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+#follow-up p+p{margin-top:14px}

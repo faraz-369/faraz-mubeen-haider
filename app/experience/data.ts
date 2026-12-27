@@ -5,7 +5,7 @@ export type Story = {
   slug: string; kind: string; title: string; organisation: string; period: string;
   location?: string; headline: string; summary: string; context: string; challenge: string;
   contribution: string[]; approach: string[]; outcome: string[];
-  approachStages?: { title: string; items: string[] }[]; learning?: string[];
+  approachStages?: { title: string; items: string[] }[]; learning?: string[]; followUp?: { title: string; paragraphs: string[]; links: { label: string; href: string }[] };
   stack: string[]; evidence: Evidence[]; caveat?: string; figure?: { src: string; alt: string; caption: string }; story?: string; bullets?: string[];
 };
 
@@ -358,6 +358,15 @@ export const recognitions: Story[] = [
       { title: "Bound thesis", description: "The cover names the three authors, the supervisor and the university.", image: "/proof/thesis.webp", href: BICON_POST, label: "Supported by document", linkLabel: "Open selection and thesis post" },
       { title: "Product concept", description: "A concept image of the chat and dashboard, not a screenshot of a released product.", image: "/proof/billbachao.webp", label: "Concept" }
     ],
+    followUp: {
+      title: "First, it has to understand the message.",
+      paragraphs: [
+        "A WhatsApp helper has to read messages the way people type them. In Pakistan that is often Roman Urdu, where one word has several common spellings: bijli or bijlee, bill or bil.",
+        "In December 2026 I began studying that problem in Samajh, a separate project. It checks whether one request still leads to the same action when only the spelling changes.",
+        "Samajh is not part of BillBachao. Its requests include paying a bill and asking for the due date. It has not yet been tested on questions about the charges."
+      ],
+      links: [{ label: "Try Samajh", href: "https://samajh-omega.vercel.app" }, { label: "Read the draft report", href: "https://samajh-omega.vercel.app/report" }]
+    },
     caveat: "Selection is not funding, launch or customer demand, and I make no claim about what followed it."
   },
   {

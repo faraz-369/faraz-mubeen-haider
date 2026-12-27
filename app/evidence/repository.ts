@@ -101,6 +101,13 @@ export const evidenceItems: EvidenceItem[] = [
     links: [{ label: "University announcement", href: BICON_ANNOUNCEMENT }, { label: "Selection and thesis post", href: BICON_POST }]
   },
   {
+    id: "samajh", title: "Samajh: one request, many Roman Urdu spellings", organisation: "Independent research, with AI assistance", date: "2026", category: "Research", status: "verifiable",
+    summary: "A test set of 60 everyday requests in 299 spellings, and a rule-based reader that asks a question when it can't read an important word.",
+    contribution: "Sole author, with AI assistance.", basis: "The live tool, its open data and a draft report that lists the limits. Not peer reviewed, and no AI model has been tested on it yet.",
+    capability: "Research design, language data, evaluation",
+    links: [{ label: "Try it", href: "https://samajh-omega.vercel.app" }, { label: "Draft report", href: "https://samajh-omega.vercel.app/report" }]
+  },
+  {
     id: "code-in-place", title: "Section Leader, Code in Place", organisation: "Stanford University", date: "2025 and 2026", category: "Teaching", status: "verifiable",
     summary: "Taught introductory Python to a small live class in two consecutive years of Stanford's free global course.",
     contribution: "Led my own section as a volunteer.", basis: "Both credentials can be checked on Stanford's site.",
