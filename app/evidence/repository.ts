@@ -105,7 +105,7 @@ export const evidenceItems: EvidenceItem[] = [
     summary: "A test set of 60 everyday requests in 299 spellings, and a rule-based reader that asks a question when it can't read an important word.",
     contribution: "Sole author, with AI assistance.", basis: "The live tool, its open data and a draft report that lists the limits. Not peer reviewed, and no AI model has been tested on it yet.",
     capability: "Research design, language data, evaluation",
-    links: [{ label: "Try it", href: "https://samajh-omega.vercel.app" }, { label: "Draft report", href: "https://samajh-omega.vercel.app/report" }]
+    links: [{ label: "Try it", href: "https://samajh-omega.vercel.app" }, { label: "Draft report", href: "https://samajh-omega.vercel.app/report" }, { label: "Kaggle dataset", href: "https://www.kaggle.com/datasets/faraz369/samajh-roman-urdu-spelling-test-for-ai-agents" }]
   },
   {
     id: "code-in-place", title: "Section Leader, Code in Place", organisation: "Stanford University", date: "2025 and 2026", category: "Teaching", status: "verifiable",
