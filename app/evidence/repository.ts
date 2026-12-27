@@ -85,11 +85,11 @@ export const evidenceItems: EvidenceItem[] = [
     links: [{ label: "Live ranking", href: "https://committers.top/pakistan" }, { label: "GitHub profile", href: "https://github.com/faraz-369" }]
   },
   {
-    id: "safelite", title: "SafeLite", organisation: "Independent research", date: "Aug 2026", category: "Research", status: "verifiable",
-    summary: "Can a small language model plan robot actions safely? Every plan was valid, yet no task succeeded. The paper explains that gap.",
-    contribution: "Sole named author.", basis: "Public paper and code. Self-published, not peer reviewed.",
+    id: "safelite", title: "SafeLite", organisation: "Independent research", date: "2026", category: "Research", status: "verifiable",
+    summary: "When a robot fails, is the plan wrong or the controller? Four AI models completed 50% to 100% of simulated runs. Version 1 reported 0% because of a software error, now corrected.",
+    contribution: "Sole named author. An AI assistant found the errors and helped make the corrected version.", basis: "Public paper, code and raw results. Self-published, not peer reviewed.",
     capability: "Experiment design, LLM planning, validation",
-    links: [{ label: "Paper", href: "https://drive.google.com/file/d/1-n_fBNx1M050bD0n-33sCauIhsugFoAy/view" }, { label: "Code", href: "https://github.com/faraz-369/SafeLite" }]
+    links: [{ label: "Paper", href: "https://github.com/faraz-369/SafeLite/blob/main/paper/SafeLite-v2.pdf" }, { label: "Code", href: "https://github.com/faraz-369/SafeLite" }]
   },
   {
     id: "billbachao", title: "BillBachao, selected for BICON Cohort 10", organisation: "NUML Faisalabad final-year project", date: "2026", category: "Research", status: "verifiable",

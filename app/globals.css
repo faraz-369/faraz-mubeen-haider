@@ -113,7 +113,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 /* Research */
 .research-card{padding:26px 28px 20px}.research-card h3{margin:14px 0 4px}.research-card>p{margin:0}
 .research-figures{display:flex;gap:52px;margin:18px 0 22px}.research-figures div{display:flex;flex-direction:column-reverse}
-.research-figures dt{color:var(--muted);font-size:15px}.research-figures dd{margin:0;color:var(--ink);font-size:52px;font-weight:700;line-height:1.05;letter-spacing:-.04em}
+.research-figures dt{color:var(--muted);font-size:15px}.research-figures dd{margin:0;color:var(--ink);font-size:52px;font-weight:700;line-height:1.05;letter-spacing:-.04em;white-space:nowrap}
+@media(max-width:600px){.research-figures{gap:28px}.research-figures dd{font-size:36px}}
 .research-card .proof-links{margin-top:auto}.research-card>p:last-of-type{margin-bottom:20px}
 
 /* Hackathons */

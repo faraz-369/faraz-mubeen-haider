@@ -184,13 +184,13 @@ export default function Portfolio() {
           <div className="research-grid">
             <article className="research-card">
               <StatusBadge status={safelite.status} />
-              <h3>SafeLite: can a small model plan robot actions safely?</h3>
-              <p className="proof-org">Self-published paper, sole author · {safelite.date}</p>
+              <h3>SafeLite: is the plan wrong, or the controller?</h3>
+              <p className="proof-org">Self-published paper, sole author, with AI assistance · {safelite.date}</p>
               <dl className="research-figures">
-                <div><dt>Valid plans</dt><dd>100%</dd></div>
-                <div><dt>Tasks completed</dt><dd>0%</dd></div>
+                <div><dt>With a working controller</dt><dd>50–100%</dd></div>
+                <div><dt>With my first controller</dt><dd>0%</dd></div>
               </dl>
-              <p>Across three simulated tasks and 30 seeds, a rule checker kept every plan valid, but no task succeeded. The paper reports that failure and explains why a valid plan is not a working one. It has not been peer reviewed.</p>
+              <p>Four AI models planned three simulated robot tasks. The figures show how many runs each model completed. Version 1 reported 0% without a real test: its program had crashed and saved every run as a failure. This corrected version explains the error and shares all the data. It has not been peer reviewed.</p>
               <div className="proof-links">{safelite.links.map((link) => <a key={link.href} href={link.href} target="_blank" rel="noreferrer" aria-label={`SafeLite ${link.label.toLowerCase()}`}>{link.label} <ArrowUpRight size={13} /></a>)}</div>
             </article>
             <EvidenceCard item={billbachao} />
